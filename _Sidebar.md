@@ -1,7 +1,7 @@
 * [Overview](https://github.com/Wiznet/WIZnet-S2E-Tool/wiki/Overview)
-* Getting started guide
-  * [Options](https://github.com/Wiznet/WIZnet-S2E-Tool/wiki/Options)
+  * Getting started guide
 * [Configuration](https://github.com/Wiznet/WIZnet-S2E-Tool/wiki/Configuration)
+  * [Options](https://github.com/Wiznet/WIZnet-S2E-Tool/wiki/Options)
   * [Search](https://github.com/Wiznet/WIZnet-S2E-Tool/wiki/Configuration#search)
   * [Setting](https://github.com/Wiznet/WIZnet-S2E-Tool/wiki/Configuration#setting)
   * [Firmware Upload](https://github.com/Wiznet/WIZnet-S2E-Tool/wiki/Configuration#firmware-upload)
