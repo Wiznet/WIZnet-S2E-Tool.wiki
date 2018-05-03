@@ -5,8 +5,8 @@
   * [Search](https://github.com/Wiznet/WIZnet-S2E-Tool/wiki/Configuration#search)
   * [Setting](https://github.com/Wiznet/WIZnet-S2E-Tool/wiki/Configuration#setting)
   * [Firmware Upload](https://github.com/Wiznet/WIZnet-S2E-Tool/wiki/Configuration#firmware-upload)
-* Configuration using file
-  * Setfile
-  * Getfile
+* [Configuration using file](https://github.com/Wiznet/WIZnet-S2E-Tool/wiki/Configuration-using-file)
+  * [Setfile](https://github.com/Wiznet/WIZnet-S2E-Tool/wiki/Configuration-using-file#setfile)
+  * [Getfile](https://github.com/Wiznet/WIZnet-S2E-Tool/wiki/Configuration-using-file#getfile)
 
 
