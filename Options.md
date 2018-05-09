@@ -68,6 +68,7 @@ These are available options for WIZnet-S2E-Tool.
                             (0: Not use / 1~65535: Keep-alive packet transmission retry interval (Unit: millisecond))
     --rr number           TCP client reconnection interval value [TCP client only]
                             (0: Not use / 1~65535: TCP client reconnection interval (Unit: millisecond))
+    --tr count            TCP Retransmisstion Retry count (1~255)
 
 #### UART Command mode switch settings:
     --te {0,1}            Serial command mode switch code enable
@@ -83,6 +84,12 @@ These are available options for WIZnet-S2E-Tool.
     --setfile SETFILE     File name to Set
     --getfile GETFILE     File name to Get info. Refer default command(cmd_oneport.txt or cmd_twoport.txt).
 
+
+#### Extention GPIO configurations (Digital out mode need value) (0: Digital in / 1: Digital Out(need value) / 2: Analog in):
+    --ga [val [val ...]]  Expantion GPIO A config
+    --gb [val [val ...]]  Expantion GPIO B config
+    --gc [val [val ...]]  Expantion GPIO C config
+    --gd [val [val ...]]  Expantion GPIO D config
 ----
 
 ### Usage
@@ -95,9 +102,9 @@ You can see detail description as following command.
 
 - 1 Port S2E devices
     - WIZ750SR Series
-    - Use [Channel #0 Options](#channel-#0-options:) only.
+    - Use [Channel #0 Options](#channel-0-options) only.
 - 2 Port S2E devices
     - WIZ752SR Series
-    - Use [Channel #0 Options](#channel-#0-options:) & [Channel #1 Options](#channel-#1-options) both.
+    - Use [Channel #0 Options](#channel-0-options) & [Channel #1 Options](#channel-1-options) both.
 
 And **all other options are common** for 1 port & 2 port S2E devices.
