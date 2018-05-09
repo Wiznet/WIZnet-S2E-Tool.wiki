@@ -20,8 +20,7 @@ It works on version **2.7 and 3.6 python**.
 
 # CONFIGURATION TOOL
 - [CLI Configuration Tool](#cli-configuration-tool)
-- GLI Configuration Tool (Not suppoted yet)
-<!-- - [GUI Configuration Tool](#GUI-Configuration-Tool) -->
+- [GUI Configuration Tool (External link)](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI)
 
 ----
 
