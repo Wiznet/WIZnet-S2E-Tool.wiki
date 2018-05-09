@@ -1,7 +1,7 @@
 **WIZnet-S2E-Tool** is module Configuration & Test Tool for WIZnet S2E devices. 
 
 Python interpreter based and it is platform independent. \
-It works on version **2.7 and 3.6 python**.
+It works on version **2.7 and 3.5, 3.6 python**.
 
 ----
 
@@ -29,7 +29,7 @@ It works on version **2.7 and 3.6 python**.
 ### Pre-Check
 #### Python
 
-WIZnet-S2E-Tool works on Python version 2.7 and 3.6.
+WIZnet-S2E-Tool works on Python version 2.7 and 3.5, 3.6.
 If you don't have Python, refer to https://www.python.org/
 
 If python already installed, check the version as follow.
