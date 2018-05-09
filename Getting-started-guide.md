@@ -1,6 +1,7 @@
 ----
 **Getting started guide contents**
-* [Search](#search)
+* [Pre-Check](#pre-check)
+* [Usage](#usage)
 * [Search](#search)
 ----
 
@@ -39,9 +40,11 @@ And **all other options are common** for 1 port & 2 port S2E devices.
 
 ----
 
-## Search Devices
+## Search
 You could search devices use '-s' or '--search' option. 
 
     $ python wizconfig.py -s
+
+**mac_list.txt** is created after search operation. This involves Mac address list.
 
 ----
