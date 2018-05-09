@@ -1,5 +1,5 @@
 * [Overview](https://github.com/Wiznet/WIZnet-S2E-Tool/wiki/Overview)
-  * Getting started guide
+  * [Getting started guide](https://github.com/Wiznet/WIZnet-S2E-Tool/wiki/Getting-started-guide)
   * [Options](https://github.com/Wiznet/WIZnet-S2E-Tool/wiki/Options)
 * [Configuration](https://github.com/Wiznet/WIZnet-S2E-Tool/wiki/Configuration)
   * [Search](https://github.com/Wiznet/WIZnet-S2E-Tool/wiki/Configuration#search)
