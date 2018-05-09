@@ -5,6 +5,12 @@ It works on version **2.7 and 3.5, 3.6 python**.
 
 ----
 
+# CONFIGURATION TOOL
+- [CLI Configuration Tool](#cli-configuration-tool)
+- [GUI Configuration Tool (External link)](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI)
+
+----
+
 # SUPPORT DEVICES
 ## 1 Port Serial to Ethernet Module
 - [WIZ750SR](http://wizwiki.net/wiki/doku.php?id=products:wiz750sr:start)
@@ -18,8 +24,3 @@ It works on version **2.7 and 3.5, 3.6 python**.
 - [WIZ752SR-120](https://wizwiki.net/wiki/doku.php?id=products:s2e_module:wiz752sr-120:start)
 - [WIZ752SR-125](https://wizwiki.net/wiki/doku.php?id=products:s2e_module:wiz752sr-125:start)
 
-# CONFIGURATION TOOL
-- [CLI Configuration Tool](#cli-configuration-tool)
-- [GUI Configuration Tool (External link)](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI)
-
-----
