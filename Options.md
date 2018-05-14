@@ -6,6 +6,7 @@ These are available options for WIZnet-S2E-Tool.
                             Device mac address to configuration
     -a, --all             Configuration about all devices (in mac_list.txt)
     -c, --clear           Mac list clear
+    -v, --version         Version information
 
 #### Configuration:
     -s, --search          Search devices (in same network)
