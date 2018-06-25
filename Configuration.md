@@ -13,6 +13,8 @@ First, you could search devices use '-s' or '--search' option.
 
 And then **mac_list.txt** is created, there is MAC address information of each device.
 
+mac_list.txt file will be used when multi-device configuration. (-a or -m or other options)
+
 ----
 
 ## Setting
