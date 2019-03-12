@@ -1,4 +1,4 @@
-**WIZnet-S2E-Tool** is module Configuration & Test Tool for WIZnet S2E devices. 
+**WIZnet-S2E-Tool** is command-line module Configuration & Test Tool for WIZnet S2E devices. 
 
 Python interpreter based and it is platform independent. \
 It works on version **2.7 and 3.5, 3.6 python**.
@@ -8,6 +8,7 @@ It works on version **2.7 and 3.5, 3.6 python**.
 # CONFIGURATION TOOL
 - [CLI Configuration Tool](#cli-configuration-tool)
 - [GUI Configuration Tool (External link)](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI)
+  - If you use the Windows environment and want to use GUI(Graphic User Interface), you can check the WIZnet-S2E-Tool-GUI.
 
 ----
 
