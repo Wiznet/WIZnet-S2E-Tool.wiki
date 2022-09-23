@@ -1,7 +1,7 @@
 **WIZnet-S2E-Tool** is command-line module Configuration & Test Tool for WIZnet S2E devices. 
 
 Python interpreter based and it is platform independent. \
-It works on version **2.7 and 3.5, 3.6 python**.
+It works on **Python version 3.6 or later**.
 
 ----
 
@@ -13,15 +13,20 @@ It works on version **2.7 and 3.5, 3.6 python**.
 ----
 
 # SUPPORT DEVICES
+
 ## 1 Port Serial to Ethernet Module
-- [WIZ750SR](http://wizwiki.net/wiki/doku.php?id=products:wiz750sr:start)
-  - [WIZ750SR Github page](https://github.com/Wiznet/WIZ750SR)
-- [WIZ750SR-100](http://wizwiki.net/wiki/doku.php?id=products:wiz750sr-100:start)
-- [WIZ750SR-105](http://wizwiki.net/wiki/doku.php?id=products:wiz750sr-105:start)
-- [WIZ750SR-110](http://wizwiki.net/wiki/doku.php?id=products:wiz750sr-110:start)
-- [WIZ107SR](http://www.wiznet.io/product-item/wiz107sr/) & [WIZ108SR](http://www.wiznet.io/product-item/wiz108sr/)
+
+- [WIZ750SR](https://docs.wiznet.io/Product/S2E-Module/WIZ750SR)
+  - [WIZ750SR Github repository](https://github.com/Wiznet/WIZ750SR)
+- [WIZ750SR-100](https://docs.wiznet.io/Product/S2E-Module/WIZ750SR-1xx-Series/WIZ750SR-100)
+- [WIZ750SR-105](https://docs.wiznet.io/Product/S2E-Module/WIZ750SR-1xx-Series/WIZ750SR-105)
+- [WIZ750SR-110](https://docs.wiznet.io/Product/S2E-Module/WIZ750SR-1xx-Series/WIZ750SR-110)
+- [WIZ107SR](https://docs.wiznet.io/Product/S2E-Module/WIZ107SR) & [WIZ108SR](https://docs.wiznet.io/Product/S2E-Module/WIZ108SR)
 
 ## 2 Port Serial to Ethernet Module
-- [WIZ752SR-120](https://wizwiki.net/wiki/doku.php?id=products:s2e_module:wiz752sr-120:start)
-- [WIZ752SR-125](https://wizwiki.net/wiki/doku.php?id=products:s2e_module:wiz752sr-125:start)
 
+- [WIZ752SR-120](https://docs.wiznet.io/Product/S2E-Module/WIZ752SR-12x-Series/WIZ752SR-120)
+- [WIZ752SR-125](https://docs.wiznet.io/Product/S2E-Module/WIZ752SR-12x-Series/WIZ752SR-125)
+
+## Pre-programmed MCU
+- [W7500(P)-S2E](https://docs.wiznet.io/Product/Pre-programmed-MCU/W7500P-S2E/w7500p-s2e-EN)

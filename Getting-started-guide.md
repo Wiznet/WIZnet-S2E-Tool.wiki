@@ -1,21 +1,18 @@
 ----
 **Getting started guide contents**
-* [Pre-Check](#pre-check)
-* [Usage](#usage)
-* [Search](#search)
+- [Pre-Check](#pre-check)
+  - [Python](#python)
+- [Usage](#usage)
+- [Search](#search)
 ----
 
 ## Pre-Check
 ### Python
 
-WIZnet-S2E-Tool works on Python version 2.7 and 3.5, 3.6.
+WIZnet-S2E-Tool works on **Python version 3.6 or later**.
 If you don't have Python, refer to https://www.python.org/
 
 If python already installed, check the version as follow.
-
-    $ python --version
-    Python 2.7.X
-or
 
     $ python --version
     Python 3.6.X

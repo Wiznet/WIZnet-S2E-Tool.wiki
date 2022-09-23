@@ -1,6 +1,6 @@
 **File option contents**
-* [Getfile option](#getfile)
-* [Setfile option](#setfile)
+- [Getfile](#getfile)
+- [Setfile](#setfile)
 
 ----
 
@@ -37,7 +37,7 @@ It will create the log file(s) named **getfile_0008DCXXXXXX.log** that contains 
 ## Setfile
 You can save the settings you want to keep to a file and set them with the --setfile option. It can be used as a macro.
 
-First, To use this option, refer to WIZnet wiki's [WIZ750SR command manual](http://wizwiki.net/wiki/doku.php?id=products:wiz750sr:commandmanual:start).
+First, To use this option, refer to WIZnet wiki's [WIZ750SR command manual](https://docs.wiznet.io/Product/S2E-Module/WIZ750SR/command-manual-EN).
 
 List up commands to file. here is an example file, **set_cmd.txt**
 <pre><code>IM0
