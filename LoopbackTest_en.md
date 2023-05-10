@@ -16,13 +16,13 @@ optional arguments:
 -r RETRY, --retry RETRY            Test retry number (default: 5)
 ```
 
--t/--targetip option is for set IP address to the same network-band as host.
+`-t/--targetip` option is for set IP address to the same network-band as host.
 
   `$ python wiz75x_loopback_test.py -s <number of port> -t 192.168.X.X`
 
 ### Example
 
--r/--retry is optional, and -s/--select and -t/--targetip is essential.
+`-r/--retry` is optional, and `-s/--select` and `-t/--targetip` is essential.
 
 If host IP address is 192.168.0.50 and device is 1 port S2E module,
 
@@ -38,6 +38,7 @@ $ python wiz75x_loopback_test.py -s 2 -t 192.168.0.100
 
 
 **Result example**
+
 ```
 >python wiz75x_loopback_test.py -t 192.168.50.208 -r 5
 1 devices are detected

@@ -55,6 +55,8 @@ $ python wizconfig.py -m <IP address>
 ### Upload firmware
 Next, prepare the firmware file. You must use **App Boot firmware** file when doing this. 
 
+>The Configuration Tool only supports App firmware updates. You need to use [ISP Tool](https://docs.wiznet.io/Product/iMCU/W7500/documents/appnote/how-to-use-isp-tool) to update Boot+App firmware.
+
 To download firmware binary file, refer below link.
 - [WIZ750SR Firmware release](https://github.com/Wiznet/WIZ750SR/releases)
 

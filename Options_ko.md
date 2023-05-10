@@ -1,6 +1,6 @@
 ## Options
 
-These are available options for WIZnet-S2E-Tool.
+WIZnet-S2E-Tool에서 사용할 수 있는 옵션 모음 입니다.
 
 ### Optional arguments:
 ```
@@ -110,24 +110,3 @@ These are available options for WIZnet-S2E-Tool.
     --gc [val [val ...]]  Expantion GPIO C config
     --gd [val [val ...]]  Expantion GPIO D config
 ```
-
-## Usage
-```
-$ python wizconfig.py [Options ...]
-```
-
-You can see detail description as following command.
-```
-$ python wizconfig.py -h
-```
-
-***<About Channel #N Options>***  
-
-- 1 Port S2E devices
-  - WIZ750SR Series
-  - Use [Channel #0 Options](#channel-0-options) only.
-- 2 Port S2E devices
-  - WIZ752SR Series
-  - Use [Channel #0 Options](#channel-0-options) & [Channel #1 Options](#channel-1-options) both.
-
-And **all other options are common** for 1 port & 2 port S2E devices.

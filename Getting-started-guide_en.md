@@ -16,7 +16,6 @@ If python already installed, check the version as follow.
 
 ```
 $ python --version
-Python 3.6.X
 ```
 
 ## Usage
@@ -38,7 +37,7 @@ And **all other options are common** for 1 port & 2 port S2E devices.
 
 
 ## Search
-You could search devices use '-s' or '--search' option. 
+You could search devices use `-s` or `--search` option. 
 
 ```
 $ python wizconfig.py -s

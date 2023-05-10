@@ -9,14 +9,13 @@
 ## Prerequisite
 ### Python
 
-WIZnet-S2E-Tool works on **Python version 3.6 or later**.
-If you don't have Python, refer to https://www.python.org/
+`WIZnet-S2E-Tool`은 **Python 버전 3.6 이상**에서 작동합니다.
+Python이 없으면 [Python 공식 홈페이지](https://www.python.org/)를 참조하여 다운로드 후 설치합니다.
 
-If python already installed, check the version as follow.
+Python이 이미 설치되어 있는 경우 다음과 같이 버전을 확인합니다.
 
 ```
 $ python --version
-Python 3.6.X
 ```
 
 ## Usage
@@ -38,10 +37,11 @@ And **all other options are common** for 1 port & 2 port S2E devices.
 
 
 ## Search
-You could search devices use '-s' or '--search' option. 
+
+`-s` 또는 `--search` 옵션을 사용하여 장치를 검색할 수 있습니다.
 
 ```
 $ python wizconfig.py -s
 ```
 
->`mac_list.txt` file will be created after search operation. This involves Mac address list.
+>`mac_list.txt` 파일이 검색 후 생성됩니다. 여기에는 검색된 장치의 Mac 주소 목록이 포함됩니다.

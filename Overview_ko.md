@@ -1,15 +1,13 @@
-**WIZnet-S2E-Tool** is command-line module Configuration & Test Tool for WIZnet S2E devices. 
+`WIZnet-S2E-Tool`은 CLI(Command Line Interface) 기반 Serial to Ethernet 모듈 설정 Tool 입니다.
 
-Python interpreter based and it is platform independent.
-
-It works on **Python version 3.6 or later**.
+**Python 버전 3.6 이상**에서 작동합니다.
 
 ----
 
 # Configuration tool
-- [CLI Based](#cli-configuration-tool)
+
+- [CLI Based (This repository)](#cli-configuration-tool)
 - [GUI Based (External link)](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI)
-  - If you use the Windows environment and want to use GUI(Graphic User Interface), you can check the WIZnet-S2E-Tool-GUI.
 
 ----
 

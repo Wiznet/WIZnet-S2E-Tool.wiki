@@ -2,37 +2,38 @@
 **Configuration contents**
 - [Search](#search)
 - [Setting](#setting)
-- [Firmware Upload](#firmware-upload)
-  - [Setting device's Local IP](#setting-devices-local-ip)
-  - [Upload firmware](#upload-firmware)
+- [펌웨어 업로드](#펌웨어-업로드)
+  - [1) 장치 Local IP 설정](#1-장치-local-ip-설정)
+  - [2) Upload firmware](#2-upload-firmware)
 ----
 
 
 ## Search
-First, you could search devices use `-s` or `--search` option. 
+
+`-s` 또는 `--search` 옵션을 사용하여 장치를 검색할 수 있습니다.
 
 ```
 $ python wizconfig.py -s
 ```
 
-And then `mac_list.txt` is created, there is MAC address information of each device.
+`mac_list.txt`파일이 자동 생성되며, 검색된 장치들의 MAC 주소를 포함합니다.
 
->`mac_list.txt` file will be used when multi-device configuration. (-a or -m or other options)
+>`mac_list.txt` 파일은 다중 장치 설정 시 사용될 수 있습니다. (`-a/--all`, `-m/--multiset` 또는 기타 옵션)
 
 
 ## Setting
 
-First, find the option(s) for you want to set from [Options](https://github.com/Wiznet/WIZnet-S2E-Tool/wiki/Options). 
+먼저 [옵션](https://github.com/Wiznet/WIZnet-S2E-Tool/wiki/Options)에서 설정하려는 옵션을 찾습니다.
 
-And then config the device(s) use following command.
+해당 옵션을 사용하여 장치를 설정합니다.
 
-* **Single Device**
+* **단일 장치**
 
 ```
 $ python wizconfig.py -d 00:08:DC:XX:XX:XX [Options ...]
 ```
  
-* **Multiple Devices**
+* **여러 장치**
 
 ```
 $ python wizconfig.py -a [Options ...]
@@ -40,22 +41,26 @@ $ python wizconfig.py -a [Options ...]
 
 ----
 
-## Firmware Upload
+## 펌웨어 업로드
 
-### Setting device's Local IP
+### 1) 장치 Local IP 설정
 
-To upload a device's firmware, need to setup TCP connection with the device to send Firmware file.
+장치의 펌웨어를 업로드하려면 장치와 TCP 연결을 수립 후 펌웨어 파일을 전송해야 합니다.
 
-So first, use `-m/--multiset` option for **set IP address to the same network-band as host**.
+따라서 **IP 주소를 호스트와 동일한 네트워크 대역으로 설정**하기 위해 `-m/--multiset` 옵션을 사용할 수 있습니다.
 
 ```
 $ python wizconfig.py -m <IP address>
 ```
 
-### Upload firmware
-Next, prepare the firmware file. You must use **App Boot firmware** file when doing this. 
+### 2) Upload firmware
 
-To download firmware binary file, refer below link.
+다음으로 펌웨어 파일을 준비합니다. 이때 **App 버전** 파일을 사용해야 합니다.
+
+>Configuration Tool에서는 App 펌웨어 업데이트만 지원합니다. Boot+App 펌웨어를 업데이트 하려면 [ISP Tool](https://docs.wiznet.io/Product/iMCU/W7500/documents/appnote/how-to-use-isp-tool)을 사용해야 합니다.
+
+펌웨어 바이너리 파일을 다운로드하려면 아래 링크를 참조하세요.
+
 - [WIZ750SR Firmware release](https://github.com/Wiznet/WIZ750SR/releases)
 
 If the file is ready, perform the F/W update with the following command:
@@ -74,11 +79,11 @@ $ python wizconfig.py -a -u <F/W file path>
 
 **Upload Example**
 
-Confirm your host PC network band and set IP address to update multiple devices.
+호스트 PC 네트워크 대역을 확인하고 IP 주소를 설정하여 여러 장치를 업데이트 하는 예제입니다.
 
-Next, you have to perform search with `-s/--search` option before upload because `-m/--multiset` command use the `mac_list.txt` file.
+`-m/--multiset` 명령은 `mac_list.txt` 파일을 사용하므로 업로드 전에 `-s/--search` 옵션으로 검색을 수행해야 합니다.
 
-If your host PC use IP '192.168.0.X',
+호스트 PC IP가 '192.168.0.100' 이라고 가정했을 때, 다음과 같이 설정할 수 있습니다.
 
 ```
 # Search devices
@@ -87,7 +92,7 @@ $ python wizconfig.py -s
 # Setting Multiple devices
 $ python wizconfig.py -m 192.168.0.100
 ```
->This is example. You can use any IP address that not used, instead of '100'.
+>이것은 예시입니다. '100' 대신 PC에서 사용하지 않는 IP 주소를 사용할 수 있습니다.
 
 
 * **Single device F/W upload** (if mac address is '00:08:DC:AA:BB:CC')
