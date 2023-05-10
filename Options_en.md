@@ -1,14 +1,19 @@
+## Options
+
 These are available options for WIZnet-S2E-Tool.
 
-#### Optional arguments:
+### Optional arguments:
+```
     -h, --help            show this help message and exit
     -d MACADDR, --device MACADDR
                             Device mac address to configuration
     -a, --all             Configuration about all devices (in mac_list.txt)
     -c, --clear           Mac list clear
     -v, --version         Version information
+```
 
-#### Configuration:
+### Configuration:
+```
     -s, --search          Search devices (in same network)
     -r, --reset           Reboot device
     -f, --factory         Factory reset
@@ -16,15 +21,19 @@ These are available options for WIZnet-S2E-Tool.
                             Set IP address for all devices in 'mac_list.txt'. Parameter is first address.
     -u FWFILE, --upload FWFILE
                             Firmware upload from file
-                        
-#### General Options:
+```
+
+### General Options:
+```
     --alloc {0,1}         IP address allocation method (0: Static, 1: DHCP)
     --ip IP               Local ip address
     --subnet SUBNET       Subnet mask
     --gw GW               Gateway address
     --dns DNS             DNS server address
+```
 
-#### Channel #0 Options:
+### Channel #0 Options:
+```
     --port0 PORT0         Local port number
     --nmode0 {0,1,2,3}    Network operation mode (0: tcpclient, 1: tcpserver, 2: mixed, 3: udp)
     --rip0 IP             Remote host IP address / Domain
@@ -46,8 +55,10 @@ These are available options for WIZnet-S2E-Tool.
                             (0: Not use / 1~65535: Keep-alive packet transmission retry interval (Unit: millisecond))
     --ri number           TCP client reconnection interval value [TCP client only]
                             (0: Not use / 1~65535: TCP client reconnection interval (Unit: millisecond))
+```
 
-#### Channel #1 Options:
+### Channel #1 Options:
+```
     --port1 PORT1         Local port number
     --nmode1 {0,1,2,3}    Network operation mode (0: tcpclient, 1: tcpserver, 2: mixed, 3: udp)
     --rip1 IP             Remote host IP address / Domain
@@ -70,42 +81,53 @@ These are available options for WIZnet-S2E-Tool.
     --rr number           TCP client reconnection interval value [TCP client only]
                             (0: Not use / 1~65535: TCP client reconnection interval (Unit: millisecond))
     --tr count            TCP Retransmisstion Retry count (1~255)
+```
 
-#### UART Command mode switch settings:
+### UART Command mode switch settings:
+```
     --te {0,1}            Serial command mode switch code enable
     --ss 3-byte hex       Serial command mode switch code (default: 2B2B2B)
+```
 
-#### ETC options:
+### ETC options:
+```
     --cp {0,1}            TCP connection password enable [TCP server mode only]
     --np pw               TCP connection password (string, up to 8 bytes / default: None) [TCP server mode only]
     --sp value            Search identification code (string, up to 8 bytes / default: None)
     --dg {0,1}            Serial debug message enable (Debug UART port)
+```
 
-#### Configuration from File:
+### Configuration from File:
+```
     --setfile SETFILE     File name to Set
     --getfile GETFILE     File name to Get info. Refer default command(cmd_oneport.txt or cmd_twoport.txt).
+```
 
-
-#### Extention GPIO configurations (Digital out mode need value) (0: Digital in / 1: Digital Out(need value) / 2: Analog in):
+### Extention GPIO configurations (Digital out mode need value) (0: Digital in / 1: Digital Out(need value) / 2: Analog in):
+```
     --ga [val [val ...]]  Expantion GPIO A config
     --gb [val [val ...]]  Expantion GPIO B config
     --gc [val [val ...]]  Expantion GPIO C config
     --gd [val [val ...]]  Expantion GPIO D config
-----
+```
 
-### Usage
-    $ python wizconfig.py [Options ...]
+## Usage
+```
+$ python wizconfig.py [Options ...]
+```
+
 You can see detail description as following command.
-
-    $ python wizconfig.py -h
+```
+$ python wizconfig.py -h
+```
 
 ***<About Channel #N Options>***  
 
 - 1 Port S2E devices
-    - WIZ750SR Series
-    - Use [Channel #0 Options](#channel-0-options) only.
+  - WIZ750SR Series
+  - Use [Channel #0 Options](#channel-0-options) only.
 - 2 Port S2E devices
-    - WIZ752SR Series
-    - Use [Channel #0 Options](#channel-0-options) & [Channel #1 Options](#channel-1-options) both.
+  - WIZ752SR Series
+  - Use [Channel #0 Options](#channel-0-options) & [Channel #1 Options](#channel-1-options) both.
 
 And **all other options are common** for 1 port & 2 port S2E devices.
